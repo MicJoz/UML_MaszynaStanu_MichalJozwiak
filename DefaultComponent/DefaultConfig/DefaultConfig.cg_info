@@ -1,0 +1,50 @@
+I-Logix-RPY-Archive version 8.15.0 * 202411191641
+
+- m_fileModifyTime = { IRPYRawContainer 
+	- size = 6;
+	- value = "DefaultComponent/DefaultConfig/BramaWjaz.cpp" 5.17.2026::23:23:22
+	"DefaultComponent/DefaultConfig/BramaWjaz.h" 5.17.2026::23:23:22
+	"DefaultComponent/DefaultConfig/Default.cpp" 5.17.2026::23:23:22
+	"DefaultComponent/DefaultConfig/Default.h" 5.17.2026::23:23:22
+	"DefaultComponent/DefaultConfig/Odbiornik.cpp" 5.17.2026::23:23:22
+	"DefaultComponent/DefaultConfig/Odbiornik.h" 5.17.2026::23:23:22
+	
+}
+- m_saveUnitAndOwnerSaveUnit = { IRPYRawContainer 
+	- size = 2;
+	- value = "GUID 621d0a8a-1377-460a-a077-be46472fcdf3" "GUID a16782bf-d0a1-4f2d-b7cc-e6d43579ac5b"
+	"GUID d7b5368a-c422-410e-aca0-a280eb9885b8" "GUID a16782bf-d0a1-4f2d-b7cc-e6d43579ac5b"
+	
+}
+- size = 4;
+- hElement = { IHandle 
+	- _m2Class = "ICodeGenConfigInfo";
+	- _filename = ".\\..\\..\\Project_rpy\\DefaultComponent.cmpx";
+	- _name = "DefaultComponent\\DefaultConfig";
+	- _id = GUID 93261258-5af0-4bd8-ad4a-49a395d56e9f;
+}
+- genTime = 5.18.2026::0:13:33;
+- hElement = { IHandle 
+	- _m2Class = "IClass";
+	- _filename = ".\\..\\..\\Project_rpy\\Default.sbsx";
+	- _subsystem = "Default";
+	- _name = "Odbiornik";
+	- _id = GUID 1b14fa05-0ced-4b03-8075-1f5f0b7aefa8;
+}
+- genTime = 5.18.2026::0:13:33;
+- hElement = { IHandle 
+	- _m2Class = "ISubsystem";
+	- _filename = ".\\..\\..\\Project_rpy\\Default.sbsx";
+	- _name = "Default";
+	- _id = GUID d7b5368a-c422-410e-aca0-a280eb9885b8;
+}
+- genTime = 5.18.2026::0:13:33;
+- hElement = { IHandle 
+	- _m2Class = "IClass";
+	- _filename = ".\\..\\..\\Project_rpy\\Default.sbsx";
+	- _subsystem = "Default";
+	- _name = "BramaWjaz";
+	- _id = GUID b78b5810-9f2a-47b1-ab1c-6b4d87df1b44;
+}
+- genTime = 5.18.2026::0:13:33;
+
